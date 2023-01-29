@@ -20,6 +20,31 @@ Give the machine the following static configuration in the `Wired Connection 1` 
 * DNS servers: `192.168.3.10, 192.168.3.254` <-- We want the DNS to point back to our machine and the LAN2 interface.
 * Search domains: `dc01.vnetwork.com`
 
+![image](https://user-images.githubusercontent.com/28829981/215349457-aad40a57-d5a9-4c21-bdab-747a42ca1da9.png)
+
+## Installing Samba for the Domain Controller.
+
+Samba is basically a terminal based software that allows Windows computers and Linux computers to talk to each other and exchange resources. It's so advanced that you can actually setup a Windows Active Directory Domain Controller on the Linux OS and have your Windows machines talk to the Linux Domain Controller.
+
+Samba has a really good guide on setting this up [HERE](https://wiki.samba.org/index.php/Setting_up_Samba_as_an_Active_Directory_Domain_Controller), but I will explain the steps I took to set this up.
+
+###  Prerequisite Checks
+
+* Type into the terminal `uname -a` to verify that `dc01` is the hostname.
+* Check your DNS file by using this command `nano /etc/resolv.conf`. The `search` should always be your domain, the `nameserver1` should be the IP of the Linux machine and `nameserver2` should be the router.
+
+![image](https://user-images.githubusercontent.com/28829981/215350907-8b73b49a-6672-4b4b-b4cd-f389005f8fc3.png)
+
+* Check your hosts file, and rename the `dc01.VNETWROK.COM` line to the IP address of the computer because by default it populates a random IP address. When done, it should look like mine.
+
+![image](https://user-images.githubusercontent.com/28829981/215351110-b334c079-b9a8-4d15-919f-4d838a51dc87.png)
+
+* Check for updates if any is available by entering `apt-get update`.
+* Install the required packages that are nee.
+
+
+
+
 
 
 
