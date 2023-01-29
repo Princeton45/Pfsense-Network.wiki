@@ -40,7 +40,9 @@ Samba has a really good guide on setting this up [HERE](https://wiki.samba.org/i
 ![image](https://user-images.githubusercontent.com/28829981/215351110-b334c079-b9a8-4d15-919f-4d838a51dc87.png)
 
 * Check for updates if any is available by entering `apt-get update`.
-* Install the required packages that are nee.
+* Install the required packages that are needed for the Samba installation. Open the terminal and copy this command `apt-get install acl attr autoconf bind9utils bison build-essential \ debhelper dnsutils docbook-xml docbook-xsl flex gdb libjansson-dev
+libacl1-dev libaio-dev libarchive-dev libattrl-dev libblkid-dev libbsd-dev \ libcap-dev libcups2-dev libgnutls28-dev libgpgme-dev libjson-perl \
+libldap2-dev libncurses5-dev libpam0g-dev libparse-yapp-perl \ libpopt-dev libreadline-dev nettle-dev perl perl-modules-5.28 pkg-config \ python-all-dev python-crypto python-dbg python-dev python-dnspython python3-dnspython python-markdown python3-markdown \ python3-dev xsltproc zliblq-dev liblmdb-dev lmdb-utils`
 
 
 
