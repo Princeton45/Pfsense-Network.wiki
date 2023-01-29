@@ -22,7 +22,7 @@ Give the machine the following static configuration in the `Wired Connection 1` 
 
 ![image](https://user-images.githubusercontent.com/28829981/215349457-aad40a57-d5a9-4c21-bdab-747a42ca1da9.png)
 
-## Installing Samba for the Domain Controller.
+## Samba for the Domain Controller.
 
 Samba is basically a terminal based software that allows Windows computers and Linux computers to talk to each other and exchange resources. It's so advanced that you can actually setup a Windows Active Directory Domain Controller on the Linux OS and have your Windows machines talk to the Linux Domain Controller.
 
@@ -40,11 +40,13 @@ Samba has a really good guide on setting this up [HERE](https://wiki.samba.org/i
 ![image](https://user-images.githubusercontent.com/28829981/215351110-b334c079-b9a8-4d15-919f-4d838a51dc87.png)
 
 * Check for updates if any is available by entering `apt-get update`.
-* Install the required packages that are needed for the Samba installation. Open the terminal and copy this command `apt-get install acl attr autoconf bind9utils bison build-essential \ debhelper dnsutils docbook-xml docbook-xsl flex gdb libjansson-dev
+* Install the required packages that are needed for the Samba installation. Open the terminal and copy enter this command: `apt-get install acl attr autoconf bind9utils bison build-essential \ debhelper dnsutils docbook-xml docbook-xsl flex gdb libjansson-dev
 libacl1-dev libaio-dev libarchive-dev libattrl-dev libblkid-dev libbsd-dev \ libcap-dev libcups2-dev libgnutls28-dev libgpgme-dev libjson-perl \
 libldap2-dev libncurses5-dev libpam0g-dev libparse-yapp-perl \ libpopt-dev libreadline-dev nettle-dev perl perl-modules-5.28 pkg-config \ python-all-dev python-crypto python-dbg python-dev python-dnspython python3-dnspython python-markdown python3-markdown \ python3-dev xsltproc zliblq-dev liblmdb-dev lmdb-utils`
 
+##  3. Samba Installation 
 
+We got all the prerequisites done and now we can install the Samba client. Go to you terminal and enter this command `apt install samba krb5-config krb5-user winbind smbclient -y`. A blue screen should pop up asking about `DHCP` in which you need to select `yes`. The `Configuring Kerberos Authentication` screen should pop up and make sure that the `Default Kerberos version 5 realm` is the name of your domain (make sure it's capitalized) and the `Kerberos servers for your realm` should be `dco1.vnetwork.com`.
 
 
 
